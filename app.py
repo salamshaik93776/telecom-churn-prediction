@@ -24,7 +24,9 @@ st.write(
 with st.form("customer_form"):
 
     gender = st.selectbox("Gender", ["Female", "Male"])
-    SeniorCitizen = st.selectbox("Senior Citizen", [0, 1])
+    SeniorCitizen = st.selectbox("Senior Citizen", ["No", "Yes"])
+
+    SeniorCitizen = 1 if SeniorCitizen == "Yes" else 0
     Partner = st.selectbox("Partner", ["Yes", "No"])
     Dependents = st.selectbox("Dependents", ["Yes", "No"])
 

@@ -110,3 +110,7 @@ It combines data analysis, preprocessing, classification, model evaluation and d
 ---
 
 **Developed as a Machine Learning project using Python and Logistic Regression.**
+
+## Application Screenshots
+
+![Telecom Churn Prediction App](telecom-churn-prediction-06.streamlit.app_.png)

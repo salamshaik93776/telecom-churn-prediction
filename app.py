@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load saved model
-project_data = joblib.load("telecom_churn_model.pkl")
+project_data = joblib.load("telecom_churn_model (1).pkl")
 
 model = project_data["model"]
 scaler = project_data["scaler"]
